@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Leadership Origin Story, Certified Agile Leader 1 with Brock Argue | Superheroes Academy</title>
+<meta name="description" content="Every leader has an origin story. Spend two live online days with executive coach Brock Argue exploring yours, using developmental research, a running case study and live practice. Certified Agile Leader 1 with Superheroes Academy.">
+<style>
+  :root {
+    --ink: #0d1a2b;
+    --ink-2: #16273d;
+    --ink-3: #22385a;
+    --slate: #4a5a70;
+    --mist: #eef3f8;
+    --glacier: #dbe6f1;
+    --line: #d4dde8;
+    --dawn: #f2a74b;
+    --dawn-soft: #f9d3a0;
+    --ember: #9c4f17;
+    --white: #ffffff;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --wrap: 1080px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--white);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+  img, svg { display: block; max-width: 100%; }
+  a { color: inherit; }
+  a:focus-visible {
+    outline: 3px solid var(--dawn);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+  .eyebrow {
+    font-family: var(--sans);
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--ember);
+    margin: 0 0 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 28px;
+    height: 2px;
+    background: currentColor;
+    flex: none;
+  }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 500; margin: 0; letter-spacing: -.01em; }
+  h2 { font-size: clamp(30px, 4.6vw, 48px); line-height: 1.12; }
+  h3 { font-size: 22px; line-height: 1.3; }
+  p { margin: 0 0 1em; }
+  .lede { font-size: clamp(18px, 2.1vw, 21px); line-height: 1.6; color: var(--slate); }
+  section { position: relative; }
+  .pad { padding: clamp(64px, 10vw, 120px) 0; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    background: linear-gradient(180deg, #0a1524 0%, var(--ink) 45%, var(--ink-2) 100%);
+    color: var(--white);
+    overflow: hidden;
+    padding-top: clamp(48px, 8vw, 88px);
+  }
+  .hero .contours {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: .5;
+    pointer-events: none;
+  }
+  .hero-inner { position: relative; z-index: 2; }
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+  }
+  .hero .eyebrow { color: var(--dawn-soft); }
+  .hero-badge {
+    width: 92px;
+    height: 92px;
+    flex: none;
+    border-radius: 50%;
+    background: var(--white);
+    padding: 6px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.35);
+  }
+  .hero h1 {
+    font-size: clamp(44px, 8.4vw, 96px);
+    line-height: .98;
+    letter-spacing: -.025em;
+    margin: 8px 0 28px;
+    max-width: 11ch;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--dawn);
+  }
+  .hero .lede { color: #c9d6e6; max-width: 600px; }
+  .hero .lede strong { color: var(--white); font-weight: 600; }
+  .facts {
+    list-style: none;
+    margin: 40px 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-top: 1px solid rgba(255,255,255,.18);
+    max-width: 920px;
+  }
+  .facts li {
+    padding: 18px 20px 0 0;
+    font-size: 14.5px;
+    line-height: 1.45;
+    color: #c9d6e6;
+  }
+  .facts b {
+    display: block;
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 20px;
+    color: var(--white);
+    margin-bottom: 2px;
+  }
+  .hero-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 36px;
+    color: var(--dawn-soft);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15.5px;
+    border-bottom: 1px solid rgba(249,211,160,.45);
+    padding-bottom: 3px;
+  }
+  .hero-link:hover { color: var(--white); border-color: var(--white); }
+  .ridge { position: relative; z-index: 1; margin-top: clamp(24px, 5vw, 56px); width: 100%; height: auto; }
+
+  /* ---------- Origin ---------- */
+  .origin-grid {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: clamp(32px, 6vw, 80px);
+    align-items: start;
+  }
+  .origin h2 { margin-bottom: 28px; }
+  .case {
+    background: var(--mist);
+    border-radius: 20px;
+    padding: 34px 32px 30px;
+    position: relative;
+    overflow: hidden;
+  }
+  .case svg.case-lines { position: absolute; right: -40px; top: -30px; width: 240px; opacity: .55; }
+  .case > * { position: relative; }
+  .case .eyebrow { margin-bottom: 14px; }
+  .case h3 { font-size: 26px; margin-bottom: 4px; }
+  .case .role { color: var(--slate); font-size: 15px; margin-bottom: 18px; }
+  .case p:last-child { margin-bottom: 0; }
+
+  /* ---------- Psychology ---------- */
+  .psych { background: var(--white); border-top: 1px solid var(--line); }
+  .psych-head { max-width: 820px; }
+  .psych-head h2 { font-size: clamp(32px, 5.4vw, 58px); margin-bottom: 26px; }
+  .surprise {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: clamp(19px, 2.2vw, 23px);
+    color: var(--ink-3);
+    border-left: 3px solid var(--dawn);
+    padding-left: 18px;
+    margin: 0 0 28px;
+  }
+  .altitude {
+    margin: clamp(36px, 6vw, 64px) 0 0;
+    background: linear-gradient(180deg, #f4f8fc 0%, var(--white) 100%);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: clamp(20px, 4vw, 40px);
+  }
+  .altitude > svg { width: 100%; height: auto; }
+  .legend {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px 28px;
+    font-size: 15px;
+    color: var(--slate);
+  }
+  .legend li { display: flex; gap: 12px; align-items: flex-start; line-height: 1.45; }
+  .legend .key { flex: none; margin-top: 4px; }
+  .legend strong { color: var(--ink); font-weight: 600; }
+  .frameworks-intro { margin-top: clamp(40px, 6vw, 64px); max-width: 760px; }
+  .frameworks {
+    list-style: none;
+    margin: 28px 0 24px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .frameworks li {
+    border-top: 3px solid var(--ink);
+    padding: 18px 4px 0 0;
+  }
+  .frameworks .n {
+    font-family: var(--serif);
+    font-size: 15px;
+    color: var(--ember);
+    display: block;
+    margin-bottom: 6px;
+  }
+  .frameworks h3 { font-size: 21px; }
+  .frameworks p { font-size: 15px; color: var(--slate); margin: 6px 0 0; }
+  .notice {
+    font-family: var(--serif);
+    font-size: clamp(20px, 2.4vw, 25px);
+    line-height: 1.45;
+    max-width: 760px;
+    margin: 0;
+  }
+
+  /* ---------- Route ---------- */
+  .route-sec { background: var(--mist); }
+  .route-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: clamp(32px, 6vw, 80px);
+    align-items: start;
+  }
+  .route-intro h2 { margin-bottom: 22px; }
+  .route-intro .sticky { position: sticky; top: 32px; }
+  .route {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    counter-reset: wp;
+  }
+  .route::before {
+    content: "";
+    position: absolute;
+    left: 21px;
+    top: 24px;
+    bottom: 36px;
+    border-left: 2px dashed #9fb2c7;
+  }
+  .route li {
+    position: relative;
+    padding: 0 0 30px 70px;
+    counter-increment: wp;
+    font-size: 17.5px;
+    line-height: 1.55;
+  }
+  .route li::before {
+    content: counter(wp);
+    position: absolute;
+    left: 0;
+    top: -6px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--white);
+    border: 2px solid var(--ink-3);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 19px;
+    display: grid;
+    place-items: center;
+  }
+  .route li.summit { padding-bottom: 0; }
+  .route li.summit::before {
+    content: "";
+    background: var(--ink);
+    border-color: var(--ink);
+  }
+  .route li.summit .flag {
+    position: absolute;
+    left: 11px;
+    top: 4px;
+    width: 22px;
+    height: 24px;
+  }
+  .route li.summit .txt {
+    display: block;
+    background: var(--ink);
+    color: var(--white);
+    border-radius: 16px;
+    padding: 20px 22px;
+    margin-top: -14px;
+    font-family: var(--serif);
+    font-size: 21px;
+    line-height: 1.4;
+  }
+  .route li.summit .txt span { color: var(--dawn); }
+
+  /* ---------- Leave with ---------- */
+  .leave {
+    background: var(--ink);
+    color: var(--white);
+    overflow: hidden;
+  }
+  .leave .eyebrow { color: var(--dawn-soft); }
+  .leave h2 { margin-bottom: 14px; }
+  .leave .lede { color: #c2d0e2; max-width: 640px; }
+  .pack {
+    list-style: none;
+    margin: 44px 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .pack li {
+    grid-column: span 2;
+    background: var(--ink-2);
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 18px;
+    padding: 26px 24px;
+    font-size: 16px;
+    line-height: 1.55;
+    color: #d6e0ec;
+  }
+  .pack li:nth-child(4), .pack li:nth-child(5) { grid-column: span 3; }
+  .pack h3 { color: var(--white); font-size: 21px; margin-bottom: 8px; }
+  .pack svg { width: 34px; height: 34px; margin-bottom: 16px; }
+  .pack .cert { display: flex; gap: 16px; align-items: center; }
+  .pack .cert img { width: 76px; height: 76px; border-radius: 50%; background: var(--white); padding: 4px; flex: none; }
+  .pack li.follow { background: linear-gradient(135deg, #2a3f60 0%, var(--ink-2) 100%); border-color: rgba(242,167,75,.45); }
+
+  /* ---------- Who ---------- */
+  .who-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(32px, 6vw, 80px);
+    align-items: center;
+  }
+  .who h2 { margin-bottom: 22px; }
+  .who-quote {
+    font-family: var(--serif);
+    font-size: clamp(26px, 3.6vw, 38px);
+    line-height: 1.25;
+    margin: 0;
+    color: var(--ink);
+  }
+  .who-quote span { color: var(--ember); font-style: italic; }
+  .who-side {
+    position: relative;
+    padding: 34px 0 34px 34px;
+    border-left: 1px solid var(--line);
+  }
+  .who-side svg { width: 100%; max-width: 360px; margin-top: 26px; }
+
+  /* ---------- Voice ---------- */
+  .voice { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .voice figure { margin: 0 auto; max-width: 860px; text-align: center; }
+  .voice .mark {
+    font-family: var(--serif);
+    font-size: 110px;
+    line-height: .6;
+    color: var(--dawn);
+    display: block;
+    margin-bottom: 18px;
+  }
+  .voice blockquote {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: clamp(22px, 3vw, 32px);
+    line-height: 1.42;
+    color: var(--ink);
+  }
+  .voice figcaption {
+    margin-top: 24px;
+    font-size: 14px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--slate);
+  }
+
+  /* ---------- Trainer ---------- */
+  .trainer-grid {
+    display: grid;
+    grid-template-columns: .82fr 1.18fr;
+    gap: clamp(32px, 6vw, 80px);
+    align-items: start;
+  }
+  .portrait-wrap { position: relative; }
+  .summit-frame {
+    position: relative;
+    padding: 26px 26px 64px;
+    border-radius: 28px;
+    overflow: hidden;
+    background: linear-gradient(160deg, #0a1524 0%, var(--ink) 55%, var(--ink-2) 100%);
+    box-shadow: 0 30px 60px -30px rgba(13, 26, 43, .55);
+  }
+  .summit-frame svg.contours {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: .9;
+  }
+  .portrait {
+    position: relative;
+    z-index: 1;
+    aspect-ratio: 1 / 1;
+    border-radius: 18px;
+    overflow: hidden;
+    background: var(--ink-2);
+    box-shadow: 0 0 0 1px rgba(242, 167, 75, .55), 0 0 0 8px rgba(242, 167, 75, .08);
+  }
+  .portrait img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 30%;
+  }
+  .summit-frame svg.ridge {
+    position: absolute;
+    z-index: 2;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 96px;
+  }
+  .years {
+    margin-top: 40px;
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    border-top: 1px solid var(--line);
+    padding-top: 22px;
+  }
+  .years b {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 64px;
+    line-height: 1;
+    color: var(--ink);
+  }
+  .years span { color: var(--slate); font-size: 16px; line-height: 1.4; }
+  .trainer h2 { margin-bottom: 8px; }
+  .trainer .title { color: var(--slate); margin-bottom: 26px; font-size: 17px; }
+  .creds {
+    list-style: none;
+    margin: 32px 0 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+  }
+  .creds li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 16px;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 16px;
+  }
+  .creds strong { font-weight: 600; display: block; }
+  .creds small { color: var(--slate); font-size: 14px; }
+  .creds .logo { height: 34px; width: auto; }
+  .creds .logo.badge { height: 52px; }
+  .creds .logo.wide { height: 30px; }
+  .creds .abbr {
+    font-family: var(--serif);
+    font-size: 15px;
+    color: var(--ink-3);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px 12px;
+    white-space: nowrap;
+  }
+
+  /* ---------- Conversation ---------- */
+  .talk {
+    background: var(--ink);
+    color: var(--white);
+    overflow: hidden;
+    text-align: center;
+  }
+  .talk .contours { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .4; pointer-events: none; }
+  .talk .wrap { position: relative; z-index: 1; }
+  .talk .eyebrow { color: var(--dawn-soft); justify-content: center; }
+  .talk h2 { max-width: 760px; margin: 0 auto 20px; }
+  .talk .lede { color: #c2d0e2; max-width: 600px; margin: 0 auto 36px; }
+  .btn {
+    display: inline-block;
+    background: var(--dawn);
+    color: var(--ink);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 17px;
+    padding: 17px 30px;
+    border-radius: 999px;
+    transition: background-color .2s ease, transform .2s ease;
+  }
+  .btn:hover { background: #f7bd72; transform: translateY(-1px); }
+  .btn:focus-visible { outline-color: var(--white); }
+  .mail { margin: 22px 0 0; color: #c2d0e2; font-size: 16px; }
+  .mail a { color: var(--white); text-underline-offset: 3px; }
+  .mail a:focus-visible { outline-color: var(--white); }
+
+  /* ---------- Footer ---------- */
+  footer {
+    padding: 36px 0 44px;
+    font-size: 14px;
+    color: var(--slate);
+  }
+  footer .wrap { display: flex; gap: 20px 32px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+  footer img { width: 190px; height: auto; }
+  footer p { margin: 0; max-width: 560px; }
+  footer a { color: var(--ink); }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 900px) {
+    .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .origin-grid, .route-grid, .who-grid, .trainer-grid { grid-template-columns: 1fr; }
+    .route-intro .sticky { position: static; }
+    .frameworks { grid-template-columns: 1fr; }
+    .legend { grid-template-columns: 1fr; }
+    .pack { grid-template-columns: 1fr 1fr; }
+    .pack li, .pack li:nth-child(4), .pack li:nth-child(5) { grid-column: span 1; }
+    .pack li.follow { grid-column: span 2; }
+    .portrait-wrap { max-width: 420px; }
+    .who-side { border-left: 0; border-top: 1px solid var(--line); padding: 30px 0 0; }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    .wrap { padding: 0 20px; }
+    .hero-badge { width: 70px; height: 70px; }
+    .facts { grid-template-columns: 1fr; }
+    .facts li { padding: 14px 0 0; }
+    .pack { grid-template-columns: 1fr; }
+    .pack li.follow { grid-column: span 1; }
+    .case { padding: 28px 22px 24px; }
+    .route li { padding-left: 60px; }
+    .creds li { grid-template-columns: 1fr; gap: 8px; }
+    .creds .logo, .creds .abbr { justify-self: start; }
+    .years b { font-size: 52px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+  }
+</style>
+</head>
+<body>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <svg class="contours" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <g fill="none" stroke="#5f7da3" stroke-width="1">
+        <ellipse cx="930" cy="120" rx="80" ry="46"/>
+        <ellipse cx="930" cy="124" rx="150" ry="92"/>
+        <ellipse cx="925" cy="132" rx="230" ry="142"/>
+        <ellipse cx="918" cy="142" rx="315" ry="196"/>
+        <ellipse cx="910" cy="154" rx="405" ry="254"/>
+        <ellipse cx="900" cy="168" rx="500" ry="316"/>
+        <ellipse cx="888" cy="184" rx="600" ry="382"/>
+        <ellipse cx="874" cy="202" rx="705" ry="452"/>
+      </g>
+      <circle cx="930" cy="120" r="4" fill="#f2a74b"/>
+    </svg>
+
+    <div class="wrap hero-inner">
+      <div class="hero-top">
+        <p class="eyebrow">Certified Agile Leader 1 with Brock Argue</p>
+        <img class="hero-badge" src="images/associations/cal1-badge.png" alt="Scrum Alliance Certified Agile Leader 1 badge" width="300" height="300">
+      </div>
+      <h1>Your Leadership <em>Origin Story</em></h1>
+      <p class="lede"><strong>Every leader has an origin story.</strong> Spend two live online days with executive coach Brock Argue exploring yours, using developmental research, a running case study and live practice. Leave with a 30-day leadership experiment and a follow-up call.</p>
+
+      <ul class="facts">
+        <li><b>Two live days</b>Online, together, in real time</li>
+        <li><b>8 a.m. to 4 p.m.</b>Alberta Time, both days</li>
+        <li><b>Zoom and Mural</b>Your room and your shared wall</li>
+        <li><b>Open to every leader</b>Certification through full participation</li>
+      </ul>
+
+      <a class="hero-link" href="#conversation">Talk with Brock before you register <span aria-hidden="true">&#8595;</span></a>
+    </div>
+
+    <svg class="ridge" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path d="M0 150 L120 96 L210 128 L330 58 L430 112 L540 70 L640 120 L760 40 L860 104 L980 64 L1090 118 L1200 84 L1200 220 L0 220 Z" fill="#22385a"/>
+      <path d="M0 176 L90 140 L200 168 L300 120 L420 160 L520 126 L650 170 L770 112 L880 156 L1000 128 L1110 162 L1200 138 L1200 220 L0 220 Z" fill="#3a5478"/>
+      <path d="M760 40 L782 52 L770 56 Z" fill="#f2a74b"/>
+      <path d="M0 200 L140 178 L280 196 L420 172 L560 198 L700 176 L840 200 L980 180 L1100 196 L1200 184 L1200 220 L0 220 Z" fill="#ffffff"/>
+    </svg>
+  </header>
+
+  <!-- ============ ORIGIN ============ -->
+  <section class="origin pad" aria-labelledby="origin-title">
+    <div class="wrap origin-grid">
+      <div>
+        <p class="eyebrow">Chapter one</p>
+        <h2 id="origin-title">The moments that shaped you still shape how you lead today</h2>
+        <p class="lede">Every leader has an origin story. The moments that shaped you still shape how you lead today, especially when the pressure is on. This Certified Agile Leader 1 course is about writing the next chapter on purpose.</p>
+      </div>
+      <aside class="case" aria-labelledby="case-title">
+        <svg class="case-lines" viewBox="0 0 240 240" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="#b7c8da" stroke-width="1.2">
+            <circle cx="150" cy="90" r="20"/><circle cx="150" cy="90" r="42"/><circle cx="150" cy="90" r="66"/><circle cx="150" cy="90" r="92"/><circle cx="150" cy="90" r="120"/>
+          </g>
+        </svg>
+        <p class="eyebrow">Your running case study</p>
+        <h3 id="case-title">Maya Okafor</h3>
+        <p class="role">Newly promoted vice-president, Larkspur Foods</p>
+        <p>Over two days you advise Maya as her company faces the most complex year in its history. Every tool is tried on Maya's situation first, and then applied to your own.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ PSYCHOLOGY ============ -->
+  <section class="psych pad" aria-labelledby="psych-title">
+    <div class="wrap">
+      <div class="psych-head">
+        <p class="eyebrow">The psychology of leading</p>
+        <h2 id="psych-title">The higher you climb, the more of the landscape you can see</h2>
+        <p class="surprise">Our first cohort was surprised by how much of these two days explored the psychology of leading. That is the heart of the course.</p>
+        <p class="lede">Developmental research shows that leaders grow in stages, much like climbing a mountain. You hold more perspectives, see more of the system and stay steadier under pressure. On a hard day we all slide back down toward a narrower view.</p>
+      </div>
+
+      <figure class="altitude" aria-labelledby="alt-cap">
+        <svg viewBox="0 0 960 480" role="img" aria-labelledby="alt-svg-title alt-svg-desc">
+          <title id="alt-svg-title">A mountain with widening views</title>
+          <desc id="alt-svg-desc">A mountain with four levels marked on its slope. At each level, a band of sight extends to either side, and the band grows wider the higher it sits. A marker near the top shows where a leader leads from on a good day, and a dashed path slides down to a lower marker that shows where the same leader slides to on a hard day.</desc>
+          <!-- sightlines widen with altitude -->
+          <g stroke-linecap="round">
+            <line x1="330" y1="330" x2="630" y2="330" stroke="#c7d5e4" stroke-width="10"/>
+            <line x1="250" y1="262" x2="710" y2="262" stroke="#a9bfd6" stroke-width="10"/>
+            <line x1="160" y1="194" x2="800" y2="194" stroke="#7f9ebf" stroke-width="10"/>
+            <line x1="60" y1="126" x2="900" y2="126" stroke="#22385a" stroke-width="10"/>
+          </g>
+          <!-- mountain -->
+          <path d="M150 420 L360 250 L410 280 L480 96 L560 230 L610 200 L810 420 Z" fill="#0d1a2b"/>
+          <path d="M480 96 L512 178 L494 168 L480 196 L466 160 L452 172 Z" fill="#ffffff" opacity=".9"/>
+          <!-- contour hints on mountain -->
+          <g fill="none" stroke="#3a5478" stroke-width="1.5">
+            <path d="M268 330 Q480 300 692 330"/>
+            <path d="M330 262 Q480 240 640 262"/>
+            <path d="M402 194 Q480 180 552 194"/>
+          </g>
+          <!-- slide path -->
+          <path d="M520 138 C 600 170, 600 250, 560 300" fill="none" stroke="#f2a74b" stroke-width="3" stroke-dasharray="7 8"/>
+          <path d="M552 292 L560 306 L572 294" fill="none" stroke="#f2a74b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- markers -->
+          <circle cx="510" cy="134" r="13" fill="#f2a74b" stroke="#ffffff" stroke-width="4"/>
+          <circle cx="548" cy="318" r="11" fill="#ffffff" stroke="#f2a74b" stroke-width="4"/>
+          <!-- ground -->
+          <line x1="20" y1="420" x2="940" y2="420" stroke="#c7d5e4" stroke-width="2"/>
+          <!-- altitude scale -->
+          <g fill="#4a5a70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="600">
+            <text x="20" y="40">Wider view</text>
+            <text x="20" y="464">Narrower view</text>
+          </g>
+          <path d="M30 436 L30 60" stroke="#4a5a70" stroke-width="2"/>
+          <path d="M22 72 L30 56 L38 72" fill="none" stroke="#4a5a70" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <ul class="legend" id="alt-cap">
+          <li><svg class="key" width="34" height="12" aria-hidden="true" focusable="false"><line x1="3" y1="6" x2="31" y2="6" stroke="#22385a" stroke-width="8" stroke-linecap="round"/></svg><span><strong>Your field of view</strong> widens with each stage up the mountain, showing more perspectives and more of the system.</span></li>
+          <li><svg class="key" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" fill="#f2a74b" stroke="#ffffff" stroke-width="2"/></svg><span><strong>A good day</strong> is where you lead from when you are steady and well resourced.</span></li>
+          <li><svg class="key" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" fill="#ffffff" stroke="#f2a74b" stroke-width="3"/></svg><span><strong>A hard day</strong> pulls you down toward a narrower view we all know.</span></li>
+        </ul>
+      </figure>
+
+      <div class="frameworks-intro">
+        <p class="lede">You will work with three well-known bodies of leadership thinking.</p>
+      </div>
+      <ol class="frameworks">
+        <li><span class="n">I</span><h3>The Leadership Maturity Framework</h3><p>From Susanne Cook-Greuter</p></li>
+        <li><span class="n">II</span><h3>The 15 Commitments of Conscious Leadership</h3><p>From Jim Dethmer, Diana Chapman and Kaley Warner Klemp</p></li>
+        <li><span class="n">III</span><h3>The 7 Habits of Highly Effective People</h3><p>From Stephen R. Covey</p></li>
+      </ol>
+      <p class="notice">Each one helps you notice where you lead from on a good day and where you slide to on a hard one.</p>
+    </div>
+  </section>
+
+  <!-- ============ ROUTE ============ -->
+  <section class="route-sec pad" aria-labelledby="route-title">
+    <div class="wrap route-grid">
+      <div class="route-intro">
+        <div class="sticky">
+          <p class="eyebrow">Two days on the mountain</p>
+          <h2 id="route-title">What you will do</h2>
+          <p class="lede">The route moves from what you see around you, to how you see it, to what you will do next. Each step is live, practical and tried on Maya's world before your own.</p>
+        </div>
+      </div>
+      <ol class="route">
+        <li>Sort real situations into predictable and complex work, and see why each calls for a different kind of leadership</li>
+        <li>Put six advisers in order from the narrowest view to the widest, then uncover the stages of leadership maturity behind them</li>
+        <li>Hear the line that puts you on the defensive, and practice answering it from higher ground</li>
+        <li>Coach a peer using deep listening and powerful questions, with live feedback</li>
+        <li>Play Delegation Poker, map a value stream and walk in another department's shoes</li>
+        <li>Redesign a rule that slows your organization down, and pitch it to Larkspur's leaders</li>
+        <li class="summit">
+          <svg class="flag" viewBox="0 0 22 24" aria-hidden="true" focusable="false"><path d="M4 2 L4 22" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/><path d="M5 3 L18 7 L5 11 Z" fill="#f2a74b"/></svg>
+          <span class="txt">Design a 30-day leadership experiment, <span>your next step up the mountain</span></span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ LEAVE WITH ============ -->
+  <section class="leave pad" aria-labelledby="leave-title">
+    <div class="wrap">
+      <p class="eyebrow">What you take on your next climb</p>
+      <h2 id="leave-title">What you leave with</h2>
+      <p class="lede">Two days end. The climb continues in your real work, with Brock still in your corner.</p>
+      <ul class="pack">
+        <li>
+          <div class="cert">
+            <img src="images/associations/cal1-badge.png" alt="" width="300" height="300">
+            <div><h3>Your certification</h3>The Certified Agile Leader 1 certification and a two-year Scrum Alliance membership</div>
+          </div>
+        </li>
+        <li>
+          <svg viewBox="0 0 34 34" aria-hidden="true" focusable="false"><rect x="6" y="3" width="22" height="28" rx="3" fill="none" stroke="#f2a74b" stroke-width="2"/><path d="M11 10 H23 M11 15 H23 M11 20 H19" stroke="#c2d0e2" stroke-width="2" stroke-linecap="round"/></svg>
+          <h3>Your journal</h3>A private Leadership Learning Journal you write in after every activity
+        </li>
+        <li>
+          <svg viewBox="0 0 34 34" aria-hidden="true" focusable="false"><path d="M3 29 L13 13 L18 20 L23 9 L31 29 Z" fill="none" stroke="#f2a74b" stroke-width="2" stroke-linejoin="round"/><path d="M23 9 L23 3 L29 5 L23 7" fill="#f2a74b" stroke="#f2a74b" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          <h3>Your experiment</h3>A 30-day leadership experiment built for your real work
+        </li>
+        <li>
+          <svg viewBox="0 0 34 34" aria-hidden="true" focusable="false"><rect x="3" y="6" width="28" height="22" rx="3" fill="none" stroke="#f2a74b" stroke-width="2"/><path d="M8 12 H15 M8 17 H13 M19 12 H26 M19 17 H24 M8 22 H26" stroke="#c2d0e2" stroke-width="2" stroke-linecap="round"/></svg>
+          <h3>Your board and reading</h3>The full course board as a PDF, plus a reading list of every framework you used
+        </li>
+        <li class="follow">
+          <svg viewBox="0 0 34 34" aria-hidden="true" focusable="false"><circle cx="12" cy="13" r="5" fill="none" stroke="#f2a74b" stroke-width="2"/><circle cx="23" cy="13" r="5" fill="none" stroke="#f2a74b" stroke-width="2"/><path d="M3 30 C4 23, 20 23, 21 30 M14 30 C15 23, 31 23, 32 30" fill="none" stroke="#c2d0e2" stroke-width="2" stroke-linecap="round"/></svg>
+          <h3>Your follow-up with Brock</h3>A free follow-up conversation with Brock once your experiment has run, to look back on what you tried and choose where to climb next
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ WHO ============ -->
+  <section class="who pad" aria-labelledby="who-title">
+    <div class="wrap who-grid">
+      <div>
+        <p class="eyebrow">Who it is for</p>
+        <h2 id="who-title">Leaders of teams and leaders of leaders</h2>
+        <p class="lede">This course welcomes leaders of teams and leaders of leaders, change leaders, and coaches and Scrum Masters ready to grow as leaders themselves. Experienced leaders are especially welcome. Leaders new to agile are welcome too.</p>
+      </div>
+      <div class="who-side">
+        <p class="who-quote">The course meets you <span>where you are on the mountain</span> and helps you climb from there.</p>
+        <svg viewBox="0 0 360 90" aria-hidden="true" focusable="false">
+          <path d="M0 86 L70 40 L110 62 L180 10 L240 56 L290 34 L360 86" fill="none" stroke="#22385a" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M0 86 L50 70 L90 80 L150 54 L220 76 L300 60 L360 86" fill="none" stroke="#a9bfd6" stroke-width="2" stroke-linejoin="round"/>
+          <circle cx="110" cy="62" r="5" fill="#f2a74b"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VOICE ============ -->
+  <section class="voice pad" aria-label="What past learners say">
+    <div class="wrap">
+      <figure>
+        <span class="mark" aria-hidden="true">&ldquo;</span>
+        <blockquote><p>Brock is an exceptional teacher and coach. He brings an online class to life with creative, interactive tools, and his real-world examples and hands-on exercises make each concept build on the last.</p></blockquote>
+        <figcaption>Noelle L., consultant</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ TRAINER ============ -->
+  <section class="trainer pad" aria-labelledby="trainer-title">
+    <div class="wrap trainer-grid">
+      <div>
+        <div class="portrait-wrap">
+          <div class="summit-frame">
+            <svg class="contours" viewBox="0 0 400 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+              <g fill="none" stroke="#2c4568" stroke-width="1.2">
+                <ellipse cx="320" cy="70" rx="60" ry="40"/>
+                <ellipse cx="320" cy="70" rx="110" ry="78"/>
+                <ellipse cx="320" cy="70" rx="165" ry="118"/>
+                <ellipse cx="320" cy="70" rx="225" ry="162"/>
+                <ellipse cx="320" cy="70" rx="290" ry="210"/>
+                <ellipse cx="320" cy="70" rx="360" ry="262"/>
+              </g>
+            </svg>
+            <div class="portrait">
+              <img src="images/cal1-brock/brock-argue-headshot.jpg" alt="Black and white portrait of Brock Argue smiling in front of a brick wall" width="900" height="900">
+            </div>
+            <svg class="ridge" viewBox="0 0 400 110" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <path d="M0 110 L0 70 L46 44 L84 62 L132 26 L176 54 L214 38 L262 72 L300 50 L346 66 L400 40 L400 110 Z" fill="#22385a"/>
+              <path d="M0 110 L0 86 L60 60 L104 80 L168 46 L222 78 L270 62 L330 84 L400 64 L400 110 Z" fill="#16273d"/>
+              <path d="M0 110 L0 98 L80 78 L150 94 L232 70 L310 96 L400 82 L400 110 Z" fill="#0d1a2b"/>
+              <circle cx="168" cy="46" r="5" fill="#f2a74b"/>
+            </svg>
+          </div>
+        </div>
+        <div class="years">
+          <b>20+</b>
+          <span>years coaching leaders in fast-growing technology companies, energy firms, financial institutions and public organizations</span>
+        </div>
+      </div>
+      <div>
+        <p class="eyebrow">Your guide for the climb</p>
+        <h2 id="trainer-title">Brock Argue</h2>
+        <p class="title">Executive coach and leadership trainer at Superheroes Academy</p>
+        <p>Brock began his career as a software developer and moved into leadership, where he learned that leading others well meant growing his own self-awareness first. He has been on that climb ever since.</p>
+        <p>For more than 20 years he has coached leaders in fast-growing technology companies, energy firms, financial institutions and public organizations.</p>
+        <ul class="creds" aria-label="Brock's credentials">
+          <li><span><strong>Certified Leadership Maturity Coach</strong><small>Vertical Development Academy</small></span><img class="logo wide" src="images/cal1-brock/veda-logo.png" alt="Vertical Development Academy (VeDA) logo" width="200" height="61"></li>
+          <li><span><strong>Professional Certified Coach (PCC)</strong><small>International Coaching Federation</small></span><img class="logo badge" src="images/cal1-brock/pcc-badge.png" alt="ICF Professional Certified Coach badge" width="240" height="239"></li>
+          <li><span><strong>ORSC practitioner</strong><small>Organization and Relationship Systems Coaching, CRR Global</small></span><img class="logo badge" src="images/cal1-brock/orsc-trained-badge.png" alt="CRR Global ORSC Trained badge" width="240" height="240"></li>
+          <li><span><strong>Certified Enterprise Coach (CEC)</strong><small>Scrum Alliance</small></span><img class="logo badge" src="images/cal1-brock/cec-badge.png" alt="Scrum Alliance Certified Enterprise Coach badge" width="240" height="209"></li>
+          <li><span><strong>Certified Team Coach (CTC)</strong><small>Scrum Alliance</small></span><img class="logo badge" src="images/cal1-brock/ctc-badge.png" alt="Scrum Alliance Certified Team Coach badge" width="240" height="209"></li>
+          <li><span><strong>Certified Scrum Trainer (CST)</strong><small>Scrum Alliance</small></span><img class="logo badge" src="images/cal1-brock/cst-badge.png" alt="Scrum Alliance Certified Scrum Trainer badge" width="240" height="209"></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONVERSATION ============ -->
+  <section class="talk pad" id="conversation" aria-labelledby="talk-title">
+    <svg class="contours" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <g fill="none" stroke="#5f7da3" stroke-width="1">
+        <ellipse cx="600" cy="560" rx="160" ry="90"/>
+        <ellipse cx="600" cy="560" rx="300" ry="180"/>
+        <ellipse cx="600" cy="560" rx="450" ry="270"/>
+        <ellipse cx="600" cy="560" rx="610" ry="360"/>
+        <ellipse cx="600" cy="560" rx="780" ry="450"/>
+      </g>
+    </svg>
+    <div class="wrap">
+      <p class="eyebrow">Before you register</p>
+      <h2 id="talk-title">Wondering whether this is the right next chapter?</h2>
+      <p class="lede">Bring your questions about the course, your role or your team to a short, unhurried conversation with Brock.</p>
+      <a class="btn" href="https://schedule.superheroes.academy/brock" target="_blank" rel="noopener">Book a 30-minute conversation with Brock</a>
+      <p class="mail">Prefer email? Write to <a href="mailto:info@superheroes.academy">info@superheroes.academy</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="https://superheroes.academy/" target="_blank" rel="noopener"><img src="images/associations/sha-logo.png" alt="Superheroes Academy home page" width="2500" height="623"></a>
+    <p>Your Leadership Origin Story is a Scrum Alliance Certified Agile Leader 1 course taught by Brock Argue with <a href="https://superheroes.academy/" target="_blank" rel="noopener">Superheroes Academy</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
