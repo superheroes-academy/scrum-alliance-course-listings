@@ -151,6 +151,63 @@
   .hero-link:hover { color: var(--white); border-color: var(--white); }
   .ridge { position: relative; z-index: 1; margin-top: clamp(24px, 5vw, 56px); width: 100%; height: auto; }
 
+  /* ---------- Video ---------- */
+  .film { padding: clamp(8px, 2vw, 24px) 0 0; }
+  .film-head { max-width: 720px; margin: 0 auto 28px; text-align: center; }
+  .film-head .eyebrow { justify-content: center; }
+  .film-head h2 { margin-bottom: 14px; }
+  .film-frame {
+    position: relative;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 12px;
+    border-radius: 26px;
+    background: linear-gradient(160deg, #0a1524 0%, var(--ink) 55%, var(--ink-3) 100%);
+    box-shadow: 0 30px 60px -30px rgba(13, 26, 43, .55);
+  }
+  .film-screen {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    border-radius: 16px;
+    overflow: hidden;
+    background: var(--ink);
+  }
+  .film-screen img, .film-screen iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    object-fit: cover;
+  }
+  .film-play {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    padding: 0 0 7% 4.2%;
+    background: linear-gradient(0deg, rgba(13, 26, 43, .35) 0%, rgba(13, 26, 43, 0) 45%);
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .film-play:hover span, .film-play:focus-visible span { background: var(--dawn-soft); }
+  .film-play span {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 24px 14px 18px;
+    border-radius: 999px;
+    background: var(--dawn);
+    font-weight: 700;
+    font-size: 16px;
+    box-shadow: 0 12px 30px -10px rgba(0, 0, 0, .5);
+    transition: background .2s ease;
+  }
+  .film-play svg { width: 26px; height: 26px; }
+  .film-play .long { font-style: normal; }
+  .film-note { text-align: center; color: var(--slate); font-size: 15px; margin: 18px 0 0; }
+
   /* ---------- Origin ---------- */
   .origin-grid {
     display: grid;
@@ -547,6 +604,11 @@
   @media (max-width: 560px) {
     body { font-size: 16px; }
     .wrap { padding: 0 20px; }
+    .film-frame { padding: 8px; border-radius: 20px; }
+    .film-screen { border-radius: 13px; }
+    .film-play span { padding: 9px 15px 9px 10px; font-size: 14px; gap: 9px; }
+    .film-play svg { width: 22px; height: 22px; }
+    .film-play .long { display: none; }
     .hero-badge { width: 70px; height: 70px; }
     .facts { grid-template-columns: 1fr; }
     .facts li { padding: 14px 0 0; }
@@ -608,6 +670,25 @@
       <path d="M0 200 L140 178 L280 196 L420 172 L560 198 L700 176 L840 200 L980 180 L1100 196 L1200 184 L1200 220 L0 220 Z" fill="#ffffff"/>
     </svg>
   </header>
+
+  <!-- ============ VIDEO ============ -->
+  <section class="film" aria-labelledby="film-title">
+    <div class="wrap">
+      <div class="film-head">
+        <p class="eyebrow">Meet your guide</p>
+        <h2 id="film-title">Hear it from Brock</h2>
+        <p class="lede">Brock shares where this course came from and what it can do for the way you lead.</p>
+      </div>
+      <div class="film-frame">
+        <div class="film-screen" id="film-screen">
+          <img src="images/cal1-brock/cal1-video-poster.jpg" alt="Brock Argue introducing Your Leadership Origin Story" width="1280" height="720" loading="lazy">
+          <a class="film-play" id="film-play" aria-label="Play the introduction video from Brock" href="https://youtu.be/kiv1FwrCGlo" target="_blank" rel="noopener">
+            <span><svg viewBox="0 0 26 26" aria-hidden="true" focusable="false"><circle cx="13" cy="13" r="13" fill="#0d1a2b"/><path d="M10.5 8.5 L18 13 L10.5 17.5 Z" fill="#f2a74b"/></svg><b>Play<em class="long"> the introduction</em></b></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- ============ ORIGIN ============ -->
   <section class="origin pad" aria-labelledby="origin-title">
@@ -863,5 +944,24 @@
   </div>
 </footer>
 
+<script>
+  (function () {
+    var play = document.getElementById("film-play");
+    if (!play) return;
+    play.addEventListener("click", function (e) {
+      e.preventDefault();
+      var frame = document.createElement("iframe");
+      frame.src = "https://www.youtube-nocookie.com/embed/kiv1FwrCGlo?autoplay=1&rel=0";
+      frame.title = "CAL 1, Your Leadership Origin Story, with Brock Argue";
+      frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      frame.referrerPolicy = "strict-origin-when-cross-origin";
+      frame.allowFullscreen = true;
+      var screen = document.getElementById("film-screen");
+      screen.innerHTML = "";
+      screen.appendChild(frame);
+      frame.focus();
+    });
+  })();
+</script>
 </body>
 </html>
