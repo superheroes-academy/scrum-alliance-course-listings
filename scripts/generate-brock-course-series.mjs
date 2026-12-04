@@ -213,6 +213,7 @@ function renderCourse(course) {
   <meta name="description" content="${esc(course.description)} Live online with Brock Argue and Superheroes Academy.">
   <title>${esc(course.title)} with Brock Argue | Superheroes Academy</title>
   <link rel="stylesheet" href="css/brock-course-series.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/iframe-resizer/4.3.7/iframeResizer.contentWindow.min.js"></script>
 </head>
 <body data-theme="${course.theme}">
 <div class="page-shell">
